@@ -1,0 +1,19 @@
+name: R4S MQTT Bridge
+version: "1.0.0"
+slug: r4s-mqtt
+description: "MQTT bridge for Redmond RCM-M1525S coffee machine via Bluetooth"
+arch:
+  - amd64
+  - aarch64
+startup: services
+boot: auto
+options:
+  mqtt_host: core-mosquitto
+  mqtt_user: user
+  mqtt_pass: passwd
+  device_mac: D8:48:94:D7:01:A7
+schema:
+  mqtt_host: str
+  mqtt_user: str
+  mqtt_pass: str
+  device_mac: str
